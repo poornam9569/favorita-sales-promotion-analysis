@@ -64,12 +64,3 @@ Files are in the `sql/` folder (run in [sqliteonline.com](https://sqliteonline.c
 ## Links
 - Kaggle notebook: https://www.kaggle.com/code/poornam004/favorita-sales-promotions-product-family
 
-## AI use declaration
-I used an AI assistant (Claude by Anthropic) during this assignment, with my instructor's permission. AI helped with the following:
-- Suggesting the business question and the analysis design (period, unit of analysis, product families).
-- Generating the starter Python code (data preparation, EDA, charts, Model 1, Model 2 and model comparison) and the SQL setup script and queries.
-- Preparing the aggregated CSV files used in the SQL part.
-- Drafting the wording of the interpretations, query register and README.
-- Step-by-step guidance on using Google Colab, sqliteonline.com, GitHub and Kaggle.
-
-I ran all the code myself in Google Colab, Kaggle and sqliteonline.com, and the outputs, charts and screenshots in this repository come from my own runs. I reviewed the results and I am able to explain the code and the findings.
