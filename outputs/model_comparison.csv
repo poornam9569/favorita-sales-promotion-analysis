@@ -1,0 +1,9 @@
+,Model 1 (no interaction),Model 2 (with interaction)
+R-squared,0.9099,0.92
+Adj. R-squared,0.9097,0.9197
+AIC,4491.6978,3784.8351
+BIC,4585.5887,3912.2584
+No. of predictors (df_model),13.0,18.0
+Residual std error (log),0.3505,0.3305
+Hold-out RMSE (log),0.3582,0.3387
+Hold-out RMSE (units),997.9931,869.9481
